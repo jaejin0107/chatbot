@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: jaejin0107/chatbot:latest
+          image: jaejin040107/chatbot:latest
           ports:
             - containerPort: 5000
 ---
